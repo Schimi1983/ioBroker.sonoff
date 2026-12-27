@@ -227,6 +227,10 @@ The device card shows the connection and the Wi-Fi signal (`Wifi_Signal` in dBm)
 	### **WORK IN PROGRESS**
 -->
 ## Changelog
+### **WORK IN PROGRESS**
+* (@Schimi1983) Added limits for the built-in MQTT server: a connection must log in within 30 seconds with a login packet of at most 100 KB, and only 500 connections may wait for their login at the same time
+* (@Schimi1983) At most 100 clients with a failed login and 100 addresses with a failed TLS connection get their own warning per hour, all others share one. Very long client IDs are shortened in it
+
 ### 5.5.4 (2026-12-27)
 * (@Schimi1983) Improved the login check of the built-in MQTT server and the handling of unexpected packets
 * (@Schimi1983) Fixed: a device with a wrong user or password gets the return code 4
